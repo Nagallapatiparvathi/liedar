@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321398923949",
+    "project_id": "liedar",
+    "storage_bucket": "liedar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321398923949:android:a29cdee440a6e4aa229c24",
+        "android_client_info": {
+          "package_name": "com.company.lieDar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT71Rg9MacUzZR4SFll9FY5V2HWEAynxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
